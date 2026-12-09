@@ -1,7 +1,16 @@
 
 # A Beginner's Guide to AI Prompt Engineering: How to Master Clear & Effective AI Conversations
 
-![_image_0](images/_image_0.jpg)
+![_image_0](images/_image_0.png)
+
+## Index
+
+- [Introduction (Preliminary Introduction)](#introduction-preliminary-introduction)
+- [History and AI Concept (Brief Analogy – From Chinese Typewriter to Modern AI)](#history-and-ai-concept-brief-analogy--from-chinese-typewriter-to-modern-ai)
+- [Tier 1 - Prompting Basics: Building Context](#tier-1---prompting-basics-building-context)
+- [Tier 2 - Markdown Prompting: Make Your AI Answers Organized and Repeatable](#tier-2---markdown-prompting-make-your-ai-answers-organized-and-repeatable)
+- [Tier 3 - JSON Prompting: Achieve Stronger, More Reliable Control Over AI Outputs](#tier-3---json-prompting-achieve-stronger-more-reliable-control-over-ai-outputs)
+- [Final Statement](#final-statement)
 
 ## Introduction (Preliminary Introduction)
 

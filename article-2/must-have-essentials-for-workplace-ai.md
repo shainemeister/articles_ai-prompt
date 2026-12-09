@@ -4,6 +4,22 @@
 
 AI produces impressive but sometimes unverifiable results. This article presents a concise overview of operational reliability, prompt engineering and guardrails — from three years of hands-on, extensive daily use.
 
+## Index
+
+- [1. How to Establish Consistency](#1-how-to-establish-consistency)
+  - [1.1 Model Personality](#11-model-personality)
+  - [1.2 Prompt Basics](#12-prompt-basics)
+  - [1.3 Positive over Negative](#13-positive-over-negative)
+- [2. Prompt Engineering](#2-prompt-engineering)
+  - [2.1 Structure Format](#21-structure-format)
+  - [2.2 Concise Generalization](#22-concise-generalization)
+  - [2.3 Clear Objectives](#23-clear-objectives)
+- [3. Operational Reliability](#3-operational-reliability)
+  - [3.1 Guardrails](#31-guardrails)
+  - [3.2 Intentionality](#32-intentionality)
+  - [3.3 AI-Toolkit](#33-ai-toolkit)
+- [Closing](#closing)
+
 ## 1. HOW TO ESTABLISH CONSISTENCY 
 
 ![ai-article-thumbnail-essentials-1](images/ai-article-thumbnail-essentials-1.png)
