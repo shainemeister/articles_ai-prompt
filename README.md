@@ -1,6 +1,6 @@
 # AI Prompt Article Series
 
-This repository is a short series of essays on AI prompting. The purpose is practical: how to write instructions a language model can follow clearly, and how to keep the results consistent and reliable in real work. The first essay builds the basics. The second applies them to everyday use.
+This repository is a short series of essays on AI prompting. The purpose is practical: how to write instructions a language model can follow clearly, and how to keep the results consistent and reliable in real work. The first essay builds the basics. The second applies them to everyday use. The third sets documentation standards for the files that work is written in.
 
 ## Article 1
 [A Beginner's Guide to AI Prompt Engineering](article-1/beginners_guide_prompt_engineering.md)
@@ -49,6 +49,35 @@ Publish date: 02/22/2026
 **Summary**: Written for daily workplace use. It shows how the same wording lands differently across models, why positive instructions beat lists of don'ts, and how a structured prompt with a clear objective keeps results repeatable. It also names the two usual causes of unreliable output, lazy prompting and context latching, and pairs prompt design with guardrails that enforce what the model cannot reliably judge on its own.
 
 Publish date: 11/28/2026
+
+## Article 3
+[Must Have Advance for Workplace AI](article-3/must-have-advance-for-workplace-ai.md)
+
+![Documentation Standards](article-3/images/ai-article-thumbnail-advance-0.png)
+
+*Documentation Standards*
+
+### Index
+
+- [1. Markdown files](article-3/must-have-advance-for-workplace-ai.md#1-markdown-files)
+  - [Simple syntax](article-3/must-have-advance-for-workplace-ai.md#simple-syntax)
+  - [Common format](article-3/must-have-advance-for-workplace-ai.md#common-format)
+    - [Token efficient](article-3/must-have-advance-for-workplace-ai.md#token-efficient)
+    - [Predictability](article-3/must-have-advance-for-workplace-ai.md#predictability)
+  - [Hierarchy and structure](article-3/must-have-advance-for-workplace-ai.md#hierarchy-and-structure)
+  - [Document and header linking](article-3/must-have-advance-for-workplace-ai.md#document-and-header-linking)
+  - [Example of Essential Markdown Syntax](article-3/must-have-advance-for-workplace-ai.md#example-of-essential-markdown-syntax)
+- [2. YAML frontmatter](article-3/must-have-advance-for-workplace-ai.md#2-yaml-frontmatter)
+  - [Purpose](article-3/must-have-advance-for-workplace-ai.md#purpose)
+  - [Basic formatting](article-3/must-have-advance-for-workplace-ai.md#basic-formatting)
+  - [Scalability with AI](article-3/must-have-advance-for-workplace-ai.md#scalability-with-ai)
+- [3. Types of files](article-3/must-have-advance-for-workplace-ai.md#3-types-of-files)
+  - [Orientation](article-3/must-have-advance-for-workplace-ai.md#orientation)
+  - [Governance](article-3/must-have-advance-for-workplace-ai.md#governance)
+  - [Knowledge](article-3/must-have-advance-for-workplace-ai.md#knowledge)
+  - [Operation](article-3/must-have-advance-for-workplace-ai.md#operation)
+
+**Summary**: Written for projects that store instructions as files. It shows why Markdown is the syntax both a person and a model can read, how YAML frontmatter adds title, status, and related-file metadata above that text, and how four file roles let a project add documents only as the work grows: orientation, governance, knowledge, and operation.
 
 ---
 
