@@ -30,7 +30,7 @@ Documentation standards give AI-facing work, consistent context, format and read
 
 ![Syntax, hierarchy, and links](images/ai-article-thumbnail-advance-1.png)
 
-My prior [Article 1](path) introduced Markdown as a basic prompt design element. Here it takes on a larger role: Markdown is the standard syntax for AI-facing documentation. It is effectively a **dual-use audience** format: equally easy for a person to read and edit, and for an AI to parse.
+My prior Article [Beginners Guide to Prompt Engineering](../article-1/beginners_guide_prompt_engineering.md) introduced Markdown as a basic prompt design element. Here it takes on a larger role: Markdown is the standard syntax for AI-facing documentation. It is effectively a **dual-use audience** format: equally easy for a person to read and edit, and for an AI to parse.
 
 ### Simple syntax 
 
